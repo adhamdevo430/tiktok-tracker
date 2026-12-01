@@ -124,5 +124,19 @@
   "change": "down",
   "from": 413,
   "to": 412
+ },
+ {
+  "time": "2026-12-01T21:37:18+00:00",
+  "type": "followers",
+  "change": "down",
+  "from": 412,
+  "to": 0
+ },
+ {
+  "time": "2026-12-01T21:37:18+00:00",
+  "type": "following",
+  "change": "down",
+  "from": 296,
+  "to": 0
  }
 ]
