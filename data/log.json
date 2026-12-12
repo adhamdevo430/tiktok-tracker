@@ -208,5 +208,12 @@
   "change": "up",
   "from": 296,
   "to": 297
+ },
+ {
+  "time": "2026-12-12T20:52:12+00:00",
+  "type": "followers",
+  "change": "down",
+  "from": 411,
+  "to": 410
  }
 ]
