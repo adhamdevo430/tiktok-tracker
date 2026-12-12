@@ -201,5 +201,12 @@
   "change": "up",
   "from": 295,
   "to": 296
+ },
+ {
+  "time": "2026-12-12T10:52:08+00:00",
+  "type": "following",
+  "change": "up",
+  "from": 296,
+  "to": 297
  }
 ]
