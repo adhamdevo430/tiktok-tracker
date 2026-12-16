@@ -271,5 +271,12 @@
   "change": "down",
   "from": 297,
   "to": 296
+ },
+ {
+  "time": "2026-12-16T14:37:10+00:00",
+  "type": "following",
+  "change": "down",
+  "from": 296,
+  "to": 295
  }
 ]
