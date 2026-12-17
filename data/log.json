@@ -278,5 +278,26 @@
   "change": "down",
   "from": 296,
   "to": 295
+ },
+ {
+  "time": "2026-12-17T17:37:16+00:00",
+  "type": "followers",
+  "change": "up",
+  "from": 408,
+  "to": 409
+ },
+ {
+  "time": "2026-12-17T17:37:16+00:00",
+  "type": "following",
+  "change": "up",
+  "from": 295,
+  "to": 296
+ },
+ {
+  "time": "2026-12-17T17:37:16+00:00",
+  "type": "videos",
+  "change": "up",
+  "from": 0,
+  "to": 1
  }
 ]
