@@ -348,5 +348,19 @@
   "change": "up",
   "from": 0,
   "to": 295
+ },
+ {
+  "time": "2026-12-23T03:37:13+00:00",
+  "type": "followers",
+  "change": "down",
+  "from": 409,
+  "to": 0
+ },
+ {
+  "time": "2026-12-23T03:37:13+00:00",
+  "type": "following",
+  "change": "down",
+  "from": 295,
+  "to": 0
  }
 ]
