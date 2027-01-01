@@ -432,5 +432,19 @@
   "change": "down",
   "from": 409,
   "to": 408
+ },
+ {
+  "time": "2027-01-01T18:52:10+00:00",
+  "type": "followers",
+  "change": "down",
+  "from": 408,
+  "to": 0
+ },
+ {
+  "time": "2027-01-01T18:52:10+00:00",
+  "type": "following",
+  "change": "down",
+  "from": 295,
+  "to": 0
  }
 ]
